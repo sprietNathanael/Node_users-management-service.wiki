@@ -1,1 +1,2 @@
 * [Installation](#Installation)
+*[Usage](#Usage)
