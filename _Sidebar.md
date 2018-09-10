@@ -1,2 +1,2 @@
-* [Installation](#Installation)
-*[Usage](#Usage)
+* [Installation](#installation)
+* [Usage](#usage)
